@@ -11,3 +11,12 @@ vendas.pop(2)
 print(vendas)
 vendas[3] = 720.00
 print(vendas)
+vendas.insert(3,875) # Adicionar na posição 3 o elemento 875
+print (vendas)
+vendas.remove(875) # remove - função p/ remover o valor da lista
+vendas.pop(2) # pop - função remove pelo índice o elemento da lista
+print(vendas)
+vendas.sort() # ordenar em ordem crescente
+print(vendas)
+vendas.reverse()
+print(vendas)
