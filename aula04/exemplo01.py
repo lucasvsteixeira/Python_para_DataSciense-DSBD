@@ -18,4 +18,14 @@ fig = px.bar(
     text_auto = True
 )
 
+fig.update_layout(
+    title_font_size = 36,
+    xaxis_title_font_size = 30,
+    yaxis_title_font_size = 30,
+    xaxis_tickfont_size = 26,
+    yaxis_tickfont_size = 26,
+    legend_font_size = 26,
+    legend_title_font_size = 28
+)
+fig.update_traces(textfont_size=30)
 fig.show()
